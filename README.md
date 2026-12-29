@@ -199,14 +199,14 @@ Access the complete API documentation at: `http://localhost:8080/swagger-ui.html
 
 ### **1. Clone the Repository**
 ```bash
-git clone https://github.com/yourusername/HMS-Project.git
+git clone https://github.com/Suhrob9975/HMS-Project.git
 cd HMS-Project
 ```
 
 ### **2. Database Setup**
 
 #### **For Development (H2 Database)**
-No additional setup required. H2 will auto-configure.
+H2 is a dependency, but the repository does not include the example `dev` profile below. Create a local `application-dev.yaml` with your own development configuration before using it. The checked-in application defaults to the `product` profile.
 
 #### **For Production (PostgreSQL)**
 ```sql
@@ -268,7 +268,9 @@ java -jar target/HMS-Project-0.0.1-SNAPSHOT.jar --spring.profiles.active=product
 - **API Documentation**: http://localhost:8080/swagger-ui.html
 - **H2 Console** (dev only): http://localhost:8080/h2-console
 
-### **6. Default Login Credentials**
+### **6. Demo Login Credentials**
+
+**Local demonstration only.** These example credentials must not be used in a public deployment. Replace default accounts/passwords, keep real database and mail credentials out of Git, and review authentication and authorization before using any real patient data.
 ```
 Admin User:
 Username: admin
